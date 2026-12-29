@@ -1,1 +1,3 @@
-Research materials and supporting documentation.
+#Research Materials
+-[Research Brief]
+-[Research Process Essay]
